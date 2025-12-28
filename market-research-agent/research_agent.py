@@ -63,5 +63,5 @@ if __name__ == "__main__":
     print("Standard completion:")
     print(chat("Summarize the main trends in global cloud computing for 2024.", stream=False))
 
-    # print("\nStreaming completion:")
-    # chat("Summarize the main trends in global cloud computing for 2024.", stream=True)
+    print("\nStreaming completion:")
+    chat("Summarize the main trends in global cloud computing for 2024.", stream=True)
